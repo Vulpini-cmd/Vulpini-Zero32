@@ -1,5 +1,3 @@
-![Board Pinout](MiniZeroS3.png)
-
 # Vulpini MiniZeroS3 Development Board
 
 A breadboard-friendly ESP32 development board designed for reliable prototyping, IoT projects, and embedded applications.
